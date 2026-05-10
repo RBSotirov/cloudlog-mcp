@@ -1,0 +1,25 @@
+LZ3RBS test fixture for cloudlog-mcp
+<adif_ver:5>3.1.4
+<programid:12>cloudlog-mcp
+<eoh>
+
+<call:5>K1ABC <qso_date:8>20250115 <time_on:6>140000 <band:3>20m <mode:3>FT8 <freq:7>14.0740 <gridsquare:4>FN42 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>N <eor>
+<call:6>JA1XYZ <qso_date:8>20250120 <time_on:6>060000 <band:3>40m <mode:3>FT8 <freq:7>7.07400 <gridsquare:4>PM95 <country:5>JAPAN <dxcc:3>339 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:6>VK3ABC <qso_date:8>20250122 <time_on:6>090000 <band:3>20m <mode:3>FT8 <freq:7>14.0740 <gridsquare:4>QF22 <country:9>AUSTRALIA <dxcc:3>150 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>N <eor>
+<call:5>G0XYZ <qso_date:8>20250125 <time_on:6>190000 <band:3>40m <mode:3>SSB <submode:3>USB <freq:7>7.15000 <gridsquare:4>IO91 <country:7>ENGLAND <dxcc:3>223 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:6>DL1ABC <qso_date:8>20250130 <time_on:6>180000 <band:3>20m <mode:2>CW <freq:7>14.0300 <gridsquare:4>JO50 <country:7>GERMANY <dxcc:3>230 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>N <eor>
+<call:5>K2DEF <qso_date:8>20250201 <time_on:6>020000 <band:3>80m <mode:3>FT8 <freq:7>3.57300 <gridsquare:4>FN20 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>N <eor>
+<call:5>K3GHI <qso_date:8>20250205 <time_on:6>150000 <band:3>15m <mode:2>CW <freq:7>21.0150 <gridsquare:4>FM18 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:6>JA9XYZ <qso_date:8>20250210 <time_on:6>110000 <band:3>20m <mode:2>CW <freq:7>14.0200 <gridsquare:4>PM85 <country:5>JAPAN <dxcc:3>339 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>N <eor>
+<call:5>F5ABC <qso_date:8>20250212 <time_on:6>200000 <band:3>80m <mode:3>FT8 <freq:7>3.57300 <gridsquare:4>JN09 <country:6>FRANCE <dxcc:3>227 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>N <eor>
+<call:6>EA1XYZ <qso_date:8>20250215 <time_on:6>210000 <band:3>40m <mode:3>SSB <submode:3>USB <freq:7>7.15500 <gridsquare:4>IN73 <country:5>SPAIN <dxcc:3>281 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:6>PY1ABC <qso_date:8>20250218 <time_on:6>000000 <band:3>20m <mode:3>FT8 <freq:7>14.0740 <gridsquare:4>GG87 <country:6>BRAZIL <dxcc:3>108 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>N <eor>
+<call:6>UA3XYZ <qso_date:8>20250220 <time_on:6>150000 <band:3>20m <mode:2>CW <freq:7>14.0250 <gridsquare:4>KO95 <country:6>RUSSIA <dxcc:2>54 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>N <eor>
+<call:5>K1ABC <qso_date:8>20250301 <time_on:6>150000 <band:3>40m <mode:3>FT4 <freq:7>7.04700 <gridsquare:4>FN42 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:6>ZL1ABC <qso_date:8>20250305 <time_on:6>070000 <band:3>20m <mode:3>FT8 <freq:7>14.0740 <gridsquare:4>RF80 <country:11>NEW ZEALAND <dxcc:3>170 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>N <eor>
+<call:6>LZ2XYZ <qso_date:8>20250308 <time_on:6>170000 <band:3>80m <mode:3>SSB <submode:3>LSB <freq:7>3.74500 <gridsquare:4>KN23 <country:8>BULGARIA <dxcc:3>212 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>Y <eor>
+<call:4>W1AW <qso_date:8>20250315 <time_on:6>010000 <band:3>40m <mode:2>CW <freq:7>7.03000 <gridsquare:4>FN31 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:5>K1ABC <qso_date:8>20250320 <time_on:6>150000 <band:3>20m <mode:2>CW <freq:7>14.0250 <gridsquare:4>FN42 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>Y <eor>
+<call:6>JA1ABC <qso_date:8>20250325 <time_on:6>110000 <band:3>15m <mode:3>FT8 <freq:7>21.0740 <gridsquare:4>PM95 <country:5>JAPAN <dxcc:3>339 <lotw_qsl_rcvd:1>Y <qsl_rcvd:1>N <eor>
+<call:5>G4XYZ <qso_date:8>20250401 <time_on:6>190000 <band:3>20m <mode:3>SSB <submode:3>USB <freq:7>14.2600 <gridsquare:4>IO91 <country:7>ENGLAND <dxcc:3>223 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>Y <eor>
+<call:5>K9ABC <qso_date:8>20250410 <time_on:6>030000 <band:3>80m <mode:3>FT8 <freq:7>3.57300 <gridsquare:4>EN50 <country:13>UNITED STATES <dxcc:3>291 <lotw_qsl_rcvd:1>N <qsl_rcvd:1>N <eor>

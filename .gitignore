@@ -1,0 +1,24 @@
+.env
+.env.local
+*.adi
+*.adif
+# Keep the test fixture (it's not real log data, just deterministic samples).
+!tests/fixtures/*.adi
+!tests/fixtures/*.adif
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+.mypy_cache/
+.ruff_cache/
+uv.lock
+
+# Claude Code per-user state (project-shared settings.json may still be committed).
+.claude/settings.local.json
